@@ -1,0 +1,1 @@
+[Open Macro Builder](https://github.com/hotdog-Studio/Open-Macro-Builder) · [GNU General Public License v3](https://github.com/hotdog-Studio/Open-Macro-Builder/blob/develop/LICENSE) · Made by [hotdog Studio](https://hotdog.studio). Found something wrong on a page? [Open an issue](https://github.com/hotdog-Studio/Open-Macro-Builder/issues).
